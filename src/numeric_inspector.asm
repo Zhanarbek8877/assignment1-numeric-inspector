@@ -35,6 +35,7 @@ section .text
     global main
 
 main:
+    
     ; --- Part B, Task 1: Load values from memory into 64-bit registers ---
     movzx rax, byte [byte_value]    ; Zero-extend 8-bit value into 64-bit RAX
     movzx rbx, word [word_value]    ; Zero-extend 16-bit value into 64-bit RBX
